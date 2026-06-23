@@ -4,7 +4,7 @@ Spring Boot 4.x + JDK 21 + Netty 기반 **TCP Server 적합성 검증(PoC)** 프
 
 ## 검증 목표
 
-> 기존 Java Socket Server 기능을 Spring Boot + Netty로 대체 가능한지 검증
+>> 기존 Java Socket Server 기능을 Spring Boot + Netty로 대체 가능한지 검증
 
 ## 현재 검증 범위
 
