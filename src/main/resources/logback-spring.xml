@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <conversionRule conversionWord="txKey" class="com.example.tcpengine.logging.TxKeyConverter"/>
+
+    <springProperty scope="context" name="appName" source="spring.application.name" defaultValue="tcp-engine"/>
+
+    <!-- YYMMDD HH:mm:ss:SSS [서비스명][거래키] 메시지 -->
+    <property name="LOG_PATTERN"
+              value="%d{yyMMdd HH:mm:ss:SSS} [${appName}][%txKey] %msg%n"/>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>

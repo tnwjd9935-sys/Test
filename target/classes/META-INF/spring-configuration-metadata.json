@@ -1,0 +1,97 @@
+{
+  "groups": [
+    {
+      "name": "netty",
+      "type": "com.example.tcpengine.config.NettyProperties",
+      "sourceType": "com.example.tcpengine.config.NettyProperties"
+    },
+    {
+      "name": "netty.server",
+      "type": "com.example.tcpengine.config.NettyProperties$Server",
+      "sourceType": "com.example.tcpengine.config.NettyProperties",
+      "sourceMethod": "server()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "netty.server.allow-ip-list",
+      "type": "java.util.List<java.lang.String>",
+      "description": "접속 허용 IP 목록 (비어 있으면 전체 허용)",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server"
+    },
+    {
+      "name": "netty.server.backlog",
+      "type": "java.lang.Integer",
+      "description": "SO_BACKLOG — accept 대기 큐 크기",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    },
+    {
+      "name": "netty.server.boss-threads",
+      "type": "java.lang.Integer",
+      "description": "accept 전용 EventLoop 스레드 수",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    },
+    {
+      "name": "netty.server.idle-timeout-seconds",
+      "type": "java.lang.Integer",
+      "description": "수신 데이터 없을 때 연결 종료까지 대기 시간(초)",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    },
+    {
+      "name": "netty.server.max-body-length",
+      "type": "java.lang.Integer",
+      "description": "body( txKey+fixedCode+reserved+payload ) 최대 byte 길이",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    },
+    {
+      "name": "netty.server.min-frame-length",
+      "type": "java.lang.Integer",
+      "description": "전체 프레임(8자리 헤더+body) 최소 byte 길이",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    },
+    {
+      "name": "netty.server.port",
+      "type": "java.lang.Integer",
+      "description": "TCP listen 포트",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    },
+    {
+      "name": "netty.server.so-linger",
+      "type": "java.lang.Integer",
+      "description": "SO_LINGER 값 (현재 NettyConfiguration에서 미적용)",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    },
+    {
+      "name": "netty.server.so-reuseaddr",
+      "type": "java.lang.Boolean",
+      "description": "SO_REUSEADDR 적용 여부",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": false
+    },
+    {
+      "name": "netty.server.tcp-no-delay",
+      "type": "java.lang.Boolean",
+      "description": "TCP_NODELAY 적용 여부",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": false
+    },
+    {
+      "name": "netty.server.worker-threads",
+      "type": "java.lang.Integer",
+      "description": "read\/write 처리 EventLoop 스레드 수",
+      "sourceType": "com.example.tcpengine.config.NettyProperties$Server",
+      "defaultValue": 0
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: tcp-engine
+
+netty:
+  server:
+    port: 9000
+    boss-threads: 1
+    worker-threads: 8
+    backlog: 1024
+    max-body-length: 10485760
+    min-frame-length: 80
+    idle-timeout-seconds: 30
+    tcp-no-delay: true
+    so-reuseaddr: true
+    allow-ip-list:
+      - 127.0.0.1
+      - 192.168.219.101
+      - 0:0:0:0:0:0:0:1
